@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App with Countdown Timer</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="quiz-container">
+    <div class="timer">Time Left:<span id="time">15</span>sec</div>
+    <div id="quiz"></div>
+    <div class="navigation">
+        <button id="prevBtn" onclick="preQuestion()">⬅ Previous</button>
+        <button id="nxtBtn" onclick="nextQuestion()"">Next ➡</button>
+    </div>
+    <div id="results" class="resuts"></div>
+</div>
+<script src="index.js"></script>
+</body>
+</html>
